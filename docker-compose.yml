@@ -1,0 +1,28 @@
+# Platform Ptn-Ptn & Ptn–Ligand Docking — Container Deployment
+# Copy .env.example to .env and configure your local data paths before starting.
+#
+# Examples:
+#   Protein–Ligand dashboard:  docker compose --profile ligand up -d
+#   Protein–Ligand CLI job:    docker compose --profile ligand run --rm ligand-docking runner.py plan --campaign DEMO01 --kind docking
+#   PPI HADDOCK3 smoke check:  docker compose --profile ppi run --rm ppi-haddock3 --version
+
+services:
+  ligand-docking:
+    image: ghcr.io/luizdione/platform_docking_suite:${LIGAND_IMAGE_TAG:-latest}
+    container_name: ptn_ligand_docking
+    profiles: ["ligand"]
+    ports:
+      - "127.0.0.1:${LIGAND_DASHBOARD_PORT:-5001}:5001"
+    environment:
+      - DOCKING_DATA_DIR=/data
+    volumes:
+      - "${DOCKING_DATA_DIR:-./data/ligand}:/data"
+    restart: unless-stopped
+
+  ppi-haddock3:
+    image: ghcr.io/luizdione/ppi-haddock3:${PPI_HADDOCK_IMAGE_TAG:-latest}
+    container_name: ptn_ptn_haddock3
+    profiles: ["ppi"]
+    working_dir: /work
+    volumes:
+      - "${PPI_DOCK_DATA_ROOT:-./data/ppi}:/work"

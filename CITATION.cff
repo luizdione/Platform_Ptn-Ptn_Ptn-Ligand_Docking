@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software in authorized research, please cite it as below."
+title: "Platform Ptn-Ptn & Ptn–Ligand Docking: unified umbrella platform for protein–protein and protein–ligand molecular docking"
+abstract: >-
+  An umbrella platform for computational structural biology that unifies
+  protein–ligand virtual screening (declarative campaign registry, AutoDock Vina,
+  OpenMM molecular dynamics, Boltz-2, ADMET, toxicity, selectivity, and drug design)
+  and a two-gate protein–protein interaction (PPI) confidence funnel (Boltz-2
+  interface scoring including ipSAE, model-based and homologous-template HADDOCK3
+  refinement, and CAPRI DockQ/i-RMSD certification for molecular dynamics).
+  The public distribution repository contains installation guides, container
+  deployment configuration, and release artefacts only — no research data or
+  experimental results.
+type: software
+authors:
+  - family-names: "De-Melo"
+    given-names: "Luiz Dione Barbosa"
+    orcid: "https://orcid.org/0000-0003-2445-9943"
+    email: "luiz.melo@ifrj.edu.br"
+    affiliation: >-
+      Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro (IFRJ),
+      Rio de Janeiro, Brazil
+version: "1.0.0"
+date-released: "2026-11-26"
+repository-code: "https://github.com/luizdione/Platform_Ptn-Ptn_Ptn-Ligand_Docking"
+url: "https://github.com/luizdione/Platform_Ptn-Ptn_Ptn-Ligand_Docking"
+license-url: "https://github.com/luizdione/Platform_Ptn-Ptn_Ptn-Ligand_Docking/blob/main/LICENSE"
+keywords:
+  - molecular docking
+  - protein-protein interaction
+  - protein-ligand docking
+  - virtual screening
+  - molecular dynamics
+  - AutoDock Vina
+  - HADDOCK3
+  - Boltz-2
+  - OpenMM
+  - ipSAE
+  - DockQ
+  - structure-based drug design
+  - antiparasitic drug discovery
+  - reproducibility

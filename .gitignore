@@ -1,0 +1,14 @@
+# Local environment & user data (never commit)
+.env
+data/
+runs/
+results/
+*.pdb
+*.pdbqt
+*.cif
+*.dcd
+*.xtc
+*.npz
+*.log
+.DS_Store
+Thumbs.db
